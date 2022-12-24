@@ -1,12 +1,21 @@
-A.List of functions
+1.List of function
 
-1.Separation of nuts and bolts.
+Si.No | List of functions
+-- | --
+1 | Separation of nuts and bolts.
+2 | Separation of nuts based on their size.
+3 | Indication whether the machine is on\off.
+4 | Indication after completion of sorting.
 
-2.Separation of nuts based on their size.
+<!--EndFragment-->
+</body>
+</html>
 
-3.Indication whether the machine is on\off.
+2. Separation of nuts based on their size.
 
-4.Indication after completion of sorting.
+3. Indication whether the machine is on\off.
+
+4. Indication after completion of sorting.
 
 
 B.Function Tree
@@ -28,3 +37,8 @@ D.Concept generation
 
 
 
+[Si.No](http://si.no/)	List of functions
+1	Separation of nuts and bolts.
+2	Separation of nuts based on their size.
+3	Indication whether the machine is on\off.
+4	Indication after completion of sorting.
