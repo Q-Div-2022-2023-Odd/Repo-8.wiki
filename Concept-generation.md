@@ -27,6 +27,11 @@ D. Generated concepts
 
 ![1671794596764](https://user-images.githubusercontent.com/119679812/209433050-f5145a65-f7d1-4675-b819-1dd79b004f96.jpg)
 
+E. Function Tree
+
+![Screenshot (11)](https://user-images.githubusercontent.com/119679812/209444330-3fc7c112-3d20-4f2a-a276-fe05e2e6f0a9.png)
+
+
 
 
 
