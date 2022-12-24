@@ -48,10 +48,4 @@ Si.No | Observation from surveys | Requirements
 
 1.3 Identifying Client's Objectives
 
-Si.No | Objectives
--- | --
-1 | Machine to sort different size of nuts and bolts
-2 | Machine should have backup facility
-3 | Machine should be aesthetically pleasing
-4 | Machine should be user-friendly
-
+![Screenshot (8)](https://user-images.githubusercontent.com/119679812/209432528-072d922e-e826-4b2e-a419-4fe2cf880809.png)
