@@ -46,6 +46,3 @@ Si.No | Observation from surveys | Requirements
 3	Cost	Should be built with minimum budget
 4	Material to be used	Metal material can be used
 
-1.3 Identifying Client's Objectives
-
-![Screenshot (8)](https://user-images.githubusercontent.com/119679812/209432528-072d922e-e826-4b2e-a419-4fe2cf880809.png)
