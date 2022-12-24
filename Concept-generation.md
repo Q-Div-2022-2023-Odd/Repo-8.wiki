@@ -9,7 +9,8 @@ Si.No | List of functions
 
 B. Function Tree
 
-![Screenshot (7)](https://user-images.githubusercontent.com/119679812/209432945-bb6e1ae5-3f0c-43dc-a455-401d6a31423c.png)
+![Screenshot (10)](https://user-images.githubusercontent.com/119679812/209434039-8391fda2-26c4-459e-828d-cba38af7b07c.png)
+
 
 C. Morphological chart
 
