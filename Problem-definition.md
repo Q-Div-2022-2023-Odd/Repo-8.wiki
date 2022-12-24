@@ -37,12 +37,24 @@ Si.No | Observation from surveys | Requirements
 3 | Cost | Should be built with minimum budget
 4 | Material to be used | Metal material can be used
 
-<!--EndFragment-->
-</body>
-</html>
-[Si.No](http://si.no/)	Observation from surveys	Requirements
-1	Weight of Machine	It should be easy to carry and transportable
-2	No of operation	The machine should separate nuts and bolts
-3	Cost	Should be built with minimum budget
-4	Material to be used	Metal material can be used
+1.3 Objectives
+
+Si.No | Objectives
+-- | --
+1 | Machine should separate nuts and bolts
+2 | Machine needed to be user-friendly
+3 | Machine can have backup facility
+4 | Machine must have aesthetic looks
+
+1.4 Constraints
+
+Si.No | Constraints
+-- | --
+1 | Metal material in order to build the machine
+2 | Machine's power supply by DC current
+3 | Machine should work for 3 hours continuously
+4 | Machine need to sort materials in 2-3 minutes of time
+5 | Machine should have dimension of 3ft*3ft*3ft
+6 | 4 motors can be used in order to design the machine
+  |  
 
