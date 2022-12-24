@@ -27,3 +27,31 @@ Design a automatic machine to sort bolts and different size of nuts,which is abl
 20 | Should it indicate after the completion of the sorting? | yes |   | *** |  
 
 <!--EndFragment-->
+
+1.2 Basic survey and requirements
+
+Si.No | Observation from surveys | Requirements
+-- | -- | --
+1 | Weight of Machine | It should be easy to carry and transportable
+2 | No of operation | The machine should separate nuts and bolts
+3 | Cost | Should be built with minimum budget
+4 | Material to be used | Metal material can be used
+
+<!--EndFragment-->
+</body>
+</html>
+[Si.No](http://si.no/)	Observation from surveys	Requirements
+1	Weight of Machine	It should be easy to carry and transportable
+2	No of operation	The machine should separate nuts and bolts
+3	Cost	Should be built with minimum budget
+4	Material to be used	Metal material can be used
+
+1.3 Identifying Client's Objectives
+
+Si.No | Objectives
+-- | --
+1 | Machine to sort different size of nuts and bolts
+2 | Machine should have backup facility
+3 | Machine should be aesthetically pleasing
+4 | Machine should be user-friendly
+
