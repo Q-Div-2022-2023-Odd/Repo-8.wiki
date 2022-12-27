@@ -28,15 +28,6 @@ Design a automatic machine to sort bolts and different size of nuts,which is abl
 
 <!--EndFragment-->
 
-1.2 Basic survey and requirements
-
-Si.No | Observation from surveys | Requirements
--- | -- | --
-1 | Weight of Machine | It should be easy to carry and transportable
-2 | No of operation | The machine should separate nuts and bolts
-3 | Cost | Should be built with minimum budget
-4 | Material to be used | Metal material can be used
-
 1.3 Objectives
 
 Si.No | Objectives
