@@ -1,5 +1,3 @@
-Design a automatic machine to sort bolts and different size of nuts,which is able to do accurate sorting.It should be aesthetically pleasing and should be user-friendly.It should not exceed volume of 3 cubic ft,should be made up of metal of any kind,needed to be portable,power supply by DC current of 0-240V.Machine budget must not exceed Rs.3000 and should work 3 hours continuously.It must be weighed 4kg approximately.In the span of 2-3 minutes separation should be done.It can have backup facilities.Wooden material in order to build compartment.Must indicate whether machine is on\off and must indicate completion of separation.
-
 1.1 Question and answer
 
   |   |   |   |   |  
@@ -28,7 +26,7 @@ Design a automatic machine to sort bolts and different size of nuts,which is abl
 
 <!--EndFragment-->
 
-1.3 Objectives
+1.2Objectives
 
 Si.No | Objectives
 -- | --
@@ -37,7 +35,7 @@ Si.No | Objectives
 3 | Machine can have backup facility
 4 | Machine must have aesthetic looks
 
-1.4 Constraints
+1.3 Constraints
 
 Si.No | Constraints
 -- | --
@@ -47,5 +45,20 @@ Si.No | Constraints
 4 | Machine need to sort materials in 2-3 minutes of time
 5 | Machine should have dimension of 3ft*3ft*3ft
 6 | 4 motors can be used in order to design the machine
-  |  
+
+1.4 functions
+A. List of function
+
+Si.No | List of functions
+-- | --
+1 | Separation of nuts and bolts.
+2 | Separation of nuts based on their size.
+3 | Indication whether the machine is on\off.
+4 | Indication after completion of sorting.
+
+Problem definition:
+Nuts,bolts and drill bit sorter
+
+Design a automatic machine to sort bolts and different size of nuts,which is able to do accurate sorting.It should be aesthetically pleasing and should be user-friendly.It should not exceed volume of 3 cubic ft,should be made up of metal of any kind,needed to be portable,power supply by DC current of 0-240V.Machine budget must not exceed Rs.3000 and should work 3 hours continuously.It must be weighed 4kg approximately.In the span of 2-3 minutes separation should be done.It can have backup facilities.Wooden material in order to build compartment.Must indicate whether machine is on\off and must indicate completion of separation.
+ 
 
